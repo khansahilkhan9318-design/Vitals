@@ -1,0 +1,8 @@
+{
+  "name": "ZYVAA AI",
+  "description": "Clinical-grade biological food intelligence platform evaluating food against medical conditions and biomarkers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
